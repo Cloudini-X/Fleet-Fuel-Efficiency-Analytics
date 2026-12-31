@@ -44,7 +44,7 @@ The dashboard provides an interactive view of fuel usage patterns, vessel perfor
 
 ## 📷 Dashboard Preview
 
-![Fleet Fuel & Efficiency Analytics](Dashboard.png)
+![Fleet Fuel & Efficiency Analytics](https://github.com/Cloudini-X/Fleet-Fuel-Efficiency-Analytics/blob/main/Dashboard%20IMG.png)
 
 ## 📁 Repository Contents
 - `dashboard.pbix` – Power BI dashboard file.
